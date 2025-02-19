@@ -16,7 +16,7 @@ class Version20241026210825CreatePurchasesTable extends Migration
             $table->addBigIncrement('id');
             $table->addInteger('price');
             $table->addInteger('fee', ['default' => 0]);
-            $table->addInteger('purchascolumn: eable_id');
+            $table->addInteger('purchaseable_id');
             $table->addString('purchaseable_type');
             $table->addInteger('user_id', ['nullable' => true]);
             $table->addForeign('user_id', [
