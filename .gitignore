@@ -12,3 +12,4 @@ config/.key
 mix-manifest.json
 .phpunit.result.cache
 public/storage
+.DS_Store
