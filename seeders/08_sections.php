@@ -9,6 +9,5 @@ return [
     Section::class => [
         'title' => $faker->text(20),
         'description' => $faker->text(250),
-        'order' => 1,
-    ]
+    ],
 ];

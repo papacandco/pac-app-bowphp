@@ -11,7 +11,7 @@ class Version20250219012739AddParentIdToTechnilogyTable extends Migration
     public function up(): void
     {
         $this->alter("technologies", function (Table $table) {
-            $table->addBigIncrement("parent_id", ['nullable' => true, "default" => 0]);
+            $table->addInteger("parent_id", ["default" => 0]);
         });
     }
 

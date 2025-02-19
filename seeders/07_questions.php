@@ -50,7 +50,8 @@ $question = [
     'content' => $content,
     'user_id' => [1, 2][rand(0, 1)],
     'slug' => $faker->slug,
-    'curriculum_id' => [1, 0][rand(0, 1)],
+    'forumable_id' => [1, 0][rand(0, 1)],
+    'forumable_type' => 'App\Model\Curriculum',
 ];
 
 return [Question::class => $question];
